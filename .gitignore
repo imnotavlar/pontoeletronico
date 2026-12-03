@@ -1,0 +1,54 @@
+# Configuracoes locais
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Dependencias PHP (instalar com Composer)
+/vendor/
+
+# Logs, cache e arquivos temporarios
+/storage/logs/*
+!/storage/logs/.gitkeep
+/storage/cache/
+/cache/
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Dados locais, exportacoes e backups
+*.sql.gz
+*.dump
+*.bak
+*.backup
+*.old
+*.orig
+*.csv
+/private/
+/uploads/
+/storage/uploads/
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+
+# Arduino IDE / PlatformIO - artefatos gerados
+**/build/
+**/Debug/
+**/Release/
+.pio/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.a
+*.d
